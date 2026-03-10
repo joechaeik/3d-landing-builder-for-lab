@@ -1,0 +1,58 @@
+{
+  "hash": "07a2c184",
+  "configHash": "deb8db74",
+  "lockfileHash": "5d542bbc",
+  "browserHash": "b6b35f27",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "95489380",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "dd87f958",
+      "needsInterop": true
+    },
+    "@react-three/fiber": {
+      "src": "../../node_modules/@react-three/fiber/dist/react-three-fiber.esm.js",
+      "file": "@react-three_fiber.js",
+      "fileHash": "249d64dc",
+      "needsInterop": false
+    },
+    "@react-three/drei": {
+      "src": "../../node_modules/@react-three/drei/index.js",
+      "file": "@react-three_drei.js",
+      "fileHash": "b85e986b",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-5YXHJUWX": {
+      "file": "chunk-5YXHJUWX.js"
+    },
+    "chunk-USSYDR5O": {
+      "file": "chunk-USSYDR5O.js"
+    },
+    "chunk-Y7AWLA4Y": {
+      "file": "chunk-Y7AWLA4Y.js"
+    },
+    "chunk-SKCSXP5W": {
+      "file": "chunk-SKCSXP5W.js"
+    },
+    "hls-AE33N3ZI": {
+      "file": "hls-AE33N3ZI.js"
+    },
+    "chunk-MYHIP5LU": {
+      "file": "chunk-MYHIP5LU.js"
+    },
+    "vision_bundle-EJYKSMNM": {
+      "file": "vision_bundle-EJYKSMNM.js"
+    },
+    "chunk-DC5AMYBS": {
+      "file": "chunk-DC5AMYBS.js"
+    }
+  }
+}
